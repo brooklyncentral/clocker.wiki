@@ -1,6 +1,4 @@
-A minimalist toolkit to compose network services, specifically designed for Docker.
-
-An interesting intro is available at http://www.tech-d.net/2014/07/03/libswarm/
+A minimalist toolkit to compose network services. An interesting intro is available at http://www.tech-d.net/2014/07/03/libswarm/
 
 Using that guide, you can, for example, run something like:
 
