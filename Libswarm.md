@@ -1,4 +1,3 @@
-# What's libswarm
 A minimalist toolkit to compose network services, specifically designed for Docker.
 
 An interesting intro is available at http://www.tech-d.net/2014/07/03/libswarm/
