@@ -1,4 +1,10 @@
-Clocker and Kubernetes are both _types_ of Docker orchestration. Clocker is based on Apache Brooklyn, using technology like OASIS CAMP blueprints, which means it supports deploying applications similarly to Kubernetes, but will also provide all of the underlying Brooklyn capabilities.
+Clocker and Kubernetes are both _types_ of Docker orchestration. Clocker is written in Java and is based on Apache Brooklyn, using technology like OASIS CAMP blueprints, which means it supports deploying applications similarly to Kubernetes, but will also provide all of the underlying Brooklyn capabilities.
+
+Kubernetes is written in [go](http://golang.org/) and maintained by Google. For applications where people have already designed a pure Docker suite of micro services, and have an existing investment in Google Cloud, it is an obvious choice.
+
+Many of the roadmap features in the [design document](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/DESIGN.md) are either available in Clocker, or are being developed there as well
+
+## Kubernetes
 
 - https://github.com/GoogleCloudPlatform/kubernetes
 
@@ -6,25 +12,23 @@ Kubernetes controls a group of Docker hosts and manages a _pod_ or group of cont
 
 ## Comparision
 
-|  | Clocker | Kubernetes |
-| --- | --- | --- |
-| Provisioning | Any Cloud | GCE with CoreOS |
-| Services | Brooklyn Entities | Containers |
-| Application | CAMP Blueprint | Pod Manifest |
-| Host Agent | None | Kubelet |
-| Clustering | Policies | Replication Controller |
-| Placement | Strateies and Affinity DSL | Basic |
-| Proxying | Application specific | Kubernetes Proxy |
-| Networking | SDN | Unknown | 
-| Control Plane | Apache Brooklyn | etcd |
+|  | **Clocker** | **Kubernetes** |
+| ---:|:--- |:--- |
+| **Provisioning** | Any Cloud | GCE with CoreOS |
+| **Services** | Brooklyn Entities | Containers |
+| **Application** | CAMP Blueprint | Pod Manifest |
+| **Host Agent** | None | Kubelet |
+| **Clustering** | Policies | Replication Controller |
+| **Placement** | Strateies and Affinity DSL | Basic |
+| **Proxying** | Application specific | Kubernetes Proxy |
+| **Networking** | SDN | Unknown | 
+| **Control Plane** | Apache Brooklyn | etcd |
 
-
-
-Kubernetes is the choice if:
+**Kubernetes is the choice if:**
 - You already have several Docker images you're working with.
 - The application consists of a relatively static set of VMs. (Cf. Cloud Formation)
 
-Clocker and Brooklyn are appropriate when:
+**Clocker and Brooklyn are appropriate when:**
 - You want a blueprint which can target Docker, Cloud VMs, and other infrastructure services.
 - The application requires management policies (HA, scaling, etc), affinity rules, or has other service-level requirements.
 - You want to compose and share blueprints.
@@ -35,6 +39,6 @@ Clocker produces a similar end result, an application running on containers spre
 
 Services like the Kubernetes proxy or data replication can also be integrated into Clocker by using existing tools like Open vSwitch, Open Contrail, Flocker from ClusterHQ or Ceph. The Docker cloud that Clocker provides is itself a Brooklyn blueprint and can be extended with entities providing these services and Brooklyn will manage their deployment and configuration automatically.
 
-### Integration
+## Integration
 
 Clocker can provide the VMs and Docker infrastructure onto which Kubernetes will be able to deploy. It would take a bit of work to make Kubernetes do this, but it would then free it from the dependency on Google Cloud and GCE.
