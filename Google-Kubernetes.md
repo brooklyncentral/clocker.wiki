@@ -1,6 +1,8 @@
+Clocker and Kubernetes are both _types_ of Docker orchestration. Clocker is based on Apache Brooklyn, using technology like OASIS CAMP blueprints, which means it supports deploying applications similarly to Kubernetes, but will also provide all of the underlying Brooklyn capabilities.
+
 - https://github.com/GoogleCloudPlatform/kubernetes
 
-Clocker and Kubernetes are both _types_ of Docker orchestration. Kubernetes controls a group of Docker hosts and manages a _pod_ or group of container manifests across them via a simple placement mechanism choosing where they run. There is a custom proxy on each host to handle network traffic, including Docker LINKs. The underlying architecture is very tightly coupled to Docker and only on GCE. There is currently no portability to other infrastructures. so Kubernetes is naturally going to be limited to situations where Docker is involved already.
+Kubernetes controls a group of Docker hosts and manages a _pod_ or group of container manifests across them via a simple placement mechanism choosing where they run. There is a custom proxy on each host to handle network traffic, including Docker LINKs. The underlying architecture is very tightly coupled to Docker and only on GCE. There is currently no portability to other infrastructures. so Kubernetes is naturally going to be limited to situations where Docker is involved already.
 
 ## Comparision
 
@@ -16,8 +18,23 @@ Clocker and Kubernetes are both _types_ of Docker orchestration. Kubernetes cont
 | Networking | SDN | Unknown | 
 | Control Plane | Apache Brooklyn | etcd |
 
+
+
+Kubernetes is the choice if:
+- You already have several Docker images you're working with.
+- The application consists of a relatively static set of VMs. (Cf. Cloud Formation)
+
+Clocker and Brooklyn are appropriate when:
+- You want a blueprint which can target Docker, Cloud VMs, and other infrastructure services.
+- The application requires management policies (HA, scaling, etc), affinity rules, or has other service-level requirements.
+- You want to compose and share blueprints.
+
 ## Clocker
 
 Clocker produces a similar end result, an application running on containers spread across several Docker hosts, but is able to control and direct the process in a much more flexible fashion and run across any jclouds supported cloud. This is because Clocker uses Apache Brooklyn as the management plane, and Docker is only the underlying infrastructure for a blueprint's services to be deployed onto. The blueprints describe services in an infrastructure agnostic fashion but can be augmented with Docker specific controls like CPU shares or volumes, and Dockerfiles or container images to use as well as policies, enrichers, placement strategies and affinity rules, enabling complex orchestration and elasticity.
 
 Services like the Kubernetes proxy or data replication can also be integrated into Clocker by using existing tools like Open vSwitch, Open Contrail, Flocker from ClusterHQ or Ceph. The Docker cloud that Clocker provides is itself a Brooklyn blueprint and can be extended with entities providing these services and Brooklyn will manage their deployment and configuration automatically.
+
+### Integration
+
+Clocker can provide the VMs and Docker infrastructure onto which Kubernetes will be able to deploy. It would take a bit of work to make Kubernetes do this, but it would then free it from the dependency on Google Cloud and GCE.
