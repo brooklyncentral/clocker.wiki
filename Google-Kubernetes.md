@@ -22,7 +22,7 @@ Kubernetes controls a group of hosts and manages _pods_ (groups of containers, w
 | **Placement** | Strateies and Affinity DSL | Basic (pluggable) |
 | **Proxying** | Application specific | Kubernetes Proxy |
 | **Networking** | SDN | Native or SDN | 
-| **Control Plane** | Apache Brooklyn | etcd |
+| **Control Plane** | Apache Brooklyn | etcd (pluggable) |
 
 **Kubernetes is the choice if:**
 - You already have several Docker images you're working with.
