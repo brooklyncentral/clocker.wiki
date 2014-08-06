@@ -1,32 +1,31 @@
 Clocker and Kubernetes are both _types_ of Docker orchestration. Clocker is written in Java and is based on Apache Brooklyn, using technology like OASIS CAMP blueprints, which means it supports deploying applications similarly to Kubernetes, but will also provide all of the underlying Brooklyn capabilities.
 
-Kubernetes is written in [go](http://golang.org/) and maintained by Google. For applications where people have already designed a pure Docker suite of micro services, and have an existing investment in Google Cloud, it is an obvious choice.
+Kubernetes is written in [Go](http://golang.org/) and maintained by Google. For applications where people have already designed a pure Docker suite of micro services, and have an existing investment in Google Cloud, it is an obvious choice.
 
-Many of the roadmap features in the [design document](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/DESIGN.md) are either available in Clocker, or are being developed there as well
+Many of the roadmap features in the [design document](https://github.com/GoogleCloudPlatform/kubernetes/blob/master/DESIGN.md) are either available in Clocker, or are being developed there as well.
 
 ## Kubernetes
 
 - https://github.com/GoogleCloudPlatform/kubernetes
 
-Kubernetes controls a group of Docker hosts and manages a _pod_ or group of container manifests across them via a simple placement mechanism choosing where they run. There is a custom proxy on each host to handle network traffic, including Docker LINKs. The underlying architecture is very tightly coupled to Docker and only on GCE. There is currently no portability to other infrastructures. so Kubernetes is naturally going to be limited to situations where Docker is involved already.
+Kubernetes controls a group of hosts and manages _pods_ (groups of containers, with a similar result as Docker LINKs) across them via a simple placement mechanism to choose where they run. There is a custom proxy on each host to handle network traffic between logical services. The underlying architecture is built on Docker, but is theoretically pluggable in this regard. While it is developed on GCE first, it has been run on bare metal, Vagrant, AWS, and Microsoft Azure, with official support for several of these.
 
 ## Comparision
 
 |  | **Clocker** | **Kubernetes** |
 | ---:|:--- |:--- |
-| **Provisioning** | Any Cloud | GCE with CoreOS |
-| **Services** | Brooklyn Entities | Containers |
+| **Provisioning** | Any Cloud | Any Cloud |
+| **Services** | Brooklyn Entities | Docker Containers |
 | **Application** | CAMP Blueprint | Pod Manifest |
 | **Host Agent** | None | Kubelet |
-| **Clustering** | Policies | Replication Controller |
-| **Placement** | Strateies and Affinity DSL | Basic |
+| **Clustering** | Policies | Pluggable Controllers (e.g. replication) |
+| **Placement** | Strateies and Affinity DSL | Basic (pluggable) |
 | **Proxying** | Application specific | Kubernetes Proxy |
-| **Networking** | SDN | Unknown | 
+| **Networking** | SDN | Native or SDN | 
 | **Control Plane** | Apache Brooklyn | etcd |
 
 **Kubernetes is the choice if:**
 - You already have several Docker images you're working with.
-- The application consists of a relatively static set of VMs. (Cf. Cloud Formation)
 
 **Clocker and Brooklyn are appropriate when:**
 - You want a blueprint which can target Docker, Cloud VMs, and other infrastructure services.
