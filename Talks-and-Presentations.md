@@ -1,0 +1,9 @@
+# Clocker Talks and Presentations
+
+- **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk by [Andrew Kennedy](http://github.com/grkvlt/) at London CloudStack Meetup, June 2014.
+- **[Clocker: Docker in the Cloud](https://speakerdeck.com/grkvlt/clocker-docker-in-the-cloud)** Talk by [Andrew Kennedy](http://github.com/grkvlt/) at Edinburgh Docker Meetup, July 2014.
+- **[Clocker and OpenStack](https://speakerdeck.com/grkvlt/clocker-and-openstack)** Talk by [Andrew Kennedy](http://github.com/grkvlt/) at OpenStack online meetup, August 2014.
+- **[Clocker Evolution](https://speakerdeck.com/grkvlt/clocker-evolution)** Talk by [Andrew Kennedy](http://github.com/grkvlt/) at SVDevOps meetup, September 2014.
+- **[Deploying Complex Applications on Docker using Apache Brooklyn](https://speakerdeck.com/grkvlt/deploying-complex-applications-on-docker-using-apache-brooklyn)** Talk by [Andrew Kennedy](http://github.com/grkvlt/) at CloudOpen Düsseldorf, October 2014.
+- **[Running Riak in a Docker Cloud using Apache Brooklyn](http://www.slideshare.net/DuncanJohnstonWatt/2014-10-clocker-the-docker-cloud-maker)** Talk by [Alex Heneveld](http://twitter.com/ahtweetin) and [Duncan Johnston-Watt](http://twitter.com/duncanjw) at RICON Las Vegas 2014.
+- **[Clocker: The Docker Cloud Maker](http://www.slideshare.net/DuncanJohnstonWatt/openstack-summit-paris-clocker-lightning-talk-nov-3) Lightning talk by [Duncan Johnston-Watt](http://twitter.com/duncanjw) at OpenStack Summit Paris, November 2014.
