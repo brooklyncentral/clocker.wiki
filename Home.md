@@ -4,4 +4,4 @@ Clocker is an open source project that simplifies the creation of a Docker Cloud
 
 # Getting Started
 
-Download the [latest distribution](http://brooklyncentral.github.io/clocker/) or view some of the [[Talks and Presentations]] given by the project founders and contributors.
+Go to [GitHub](http://brooklyncentral.github.io/clocker/) and download the latest distribution or view some of the [[Talks and Presentations]] given by the project founders and contributors.
