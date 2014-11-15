@@ -7,6 +7,6 @@
 ** [[DockerInfrastructure]]
 ** [[DockerHost]]
 ** [[DockerContainer]]
-** [PlacementStrategy]]
+** [[PlacementStrategy]]
 ** [[WeaveInfrastructure]]
 ** [[WeaveContainer]]
