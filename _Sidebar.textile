@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Talks and Presentations]]
 * [[Networking tools]]
+** [[Weave]]
 ** [[libswarm]]
 ** [[Kubernetes|Google Kubernetes]]
 * Documentation
