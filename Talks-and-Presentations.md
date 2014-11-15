@@ -2,7 +2,7 @@
 
 These are listed in chronological order. There will be talks on Clocker at [ApacheCon Europe](http://sched.co/1pbvLlY), the next [Edinburgh Docker Meetup](http://www.meetup.com/Docker-Edinburgh/events/216376332/) and at [DockerCon Europe](http://europe.dockercon.com/speakers.php). Look out for announcements on Twitter from [@grkvlt](http://twitter.com/grkvlt/) and [@duncanjw](http://twitter.com/duncanjw/).
 
-- **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk byAndrew Kennedy at London CloudStack Meetup, June 2014.
+- **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk by Andrew Kennedy at London CloudStack Meetup, June 2014.
 - **[Clocker: Docker in the Cloud](https://speakerdeck.com/grkvlt/clocker-docker-in-the-cloud)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, July 2014.
 - **[Clocker and OpenStack](https://speakerdeck.com/grkvlt/clocker-and-openstack)** Talk by Andrew Kennedy at OpenStack online meetup, August 2014.
 - **[Clocker Evolution](https://speakerdeck.com/grkvlt/clocker-evolution)** Talk by Andrew Kennedy at SVDevOps meetup, September 2014.
