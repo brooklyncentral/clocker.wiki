@@ -1,6 +1,6 @@
 # Clocker Talks and Presentations
 
-These are listed in chronological order. There will be talks on Clocker at the next [Edinburgh Docker Meetup](http://www.meetup.com/Docker-Edinburgh/events/216376332/) and at [DockerCon Europe](http://europe.dockercon.com/speakers.php). Look out for announcements on Twitter from [@grkvlt](http://twitter.com/grkvlt/) and [@duncanjw](http://twitter.com/duncanjw/).
+These are listed in chronological order. Look out for announcements on Twitter from [@clockercentral](http://twitter.com/clockercentral/) or [@grkvlt](http://twitter.com/grkvlt/) and [@duncanjw](http://twitter.com/duncanjw/).
 
 - **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk by Andrew Kennedy at London CloudStack Meetup, June 2014.
 - **[Clocker: Docker in the Cloud](https://speakerdeck.com/grkvlt/clocker-docker-in-the-cloud)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, July 2014.
@@ -10,6 +10,8 @@ These are listed in chronological order. There will be talks on Clocker at the n
 - **[Running Riak in a Docker Cloud using Apache Brooklyn](http://www.slideshare.net/DuncanJohnstonWatt/2014-10-clocker-the-docker-cloud-maker)** Talk by Alex Heneveld and Duncan Johnston-Watt at RICON Las Vegas, November 2014.
 - **[Clocker: The Docker Cloud Maker](http://www.slideshare.net/DuncanJohnstonWatt/openstack-summit-paris-clocker-lightning-talk-nov-3)** Lightning talk by Duncan Johnston-Watt at OpenStack Summit Paris, November 2014.
 - **[Deploying Complex Applications on Docker using Apache Brooklyn](https://speakerdeck.com/grkvlt/deploying-complex-applications-on-docker-using-apache-brooklyn-1)** Talk by Andrew Kennedy at ApacheCon Budapest, November 2014.
+- **[Docker Networking with Clocker and Weave](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-weave)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, November 2014.
+- **[Clocker: The Docker Cloud Maker](https://speakerdeck.com/grkvlt/clocker-the-docker-cloud-maker)** Talk by Andrew Kennedy at DockerCon Europe, Amsterdam, December 2014.
 
 # Videos
 
