@@ -1,6 +1,6 @@
 # What is Clocker?
 
-Clocker is an open source project that simplifies the creation of a Docker Cloud, on any environment - physical, virtual, on-premises, private or public cloud. Automatic cluster management and cluster scaling is delivered by Apache Brooklyn.
+Clocker is an open source project that simplifies the creation of a Docker Cloud, on any environment - physical, virtual, on-premises, private or public cloud. Automatic cluster management and cluster scaling is delivered by [Apache Brooklyn](https://brooklyn.incubator.apache.org/).
 
 # Getting Started
 
