@@ -19,7 +19,7 @@ Kubernetes controls a group of hosts and manages _pods_ (groups of containers, w
 | **Application** | CAMP Blueprint | Pod Manifest |
 | **Host Agent** | None | Kubelet |
 | **Clustering** | Policies | Pluggable Controllers (e.g. replication) |
-| **Placement** | Strateies and Affinity DSL | Basic (pluggable) |
+| **Placement** | Strategies and Affinity DSL | Basic (pluggable) |
 | **Proxying** | Application specific | Kubernetes Proxy |
 | **Networking** | SDN | Native or SDN | 
 | **Control Plane** | Apache Brooklyn | etcd (pluggable) |
