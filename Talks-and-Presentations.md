@@ -12,6 +12,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Deploying Complex Applications on Docker using Apache Brooklyn](https://speakerdeck.com/grkvlt/deploying-complex-applications-on-docker-using-apache-brooklyn-1)** Talk by Andrew Kennedy at ApacheCon Budapest, November 2014.
 - **[Docker Networking with Clocker and Weave](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-weave)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, November 2014.
 - **[Clocker: The Docker Cloud Maker](https://speakerdeck.com/grkvlt/clocker-the-docker-cloud-maker)** Talk by Andrew Kennedy at DockerCon Europe, Amsterdam, December 2014.
+- **[Clocker: How to Train your Docker Cloud](https://speakerdeck.com/grkvlt/clocker-how-to-train-your-docker-cloud)** Talk by Andrew Kennedy at QCon, London, March 2015.
 
 # Videos
 
@@ -24,3 +25,7 @@ These are videos for some of the talks listed above.
 # Podcasts
 
 - The Cloudcast #166 **[Creating a Docker Cloud with Clocker](http://www.thecloudcast.net/2014/10/0-false-18-pt-18-pt-0-0-false-false.html)** with Brian Gracely and Andrew Kennedy.
+
+# Blog Posts
+
+- **[Deploying Complex Apps with Clocker, the Docker Cloud Maker](http://thenewstack.io/deploying-complex-apps-with-clocker-the-docker-cloud-maker/)** with Alex Williams and Andrew Kennedy.
