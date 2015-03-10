@@ -1,6 +1,6 @@
 # Clocker Talks and Presentations
 
-These are listed in chronological order. Look out for announcements on Twitter from [@clockercentral](http://twitter.com/clockercentral/) or [@grkvlt](http://twitter.com/grkvlt/) and [@duncanjw](http://twitter.com/duncanjw/).
+These are listed in chronological order. Look out for announcements on Twitter from **[@clockercentral](http://twitter.com/clockercentral/)** or **[@grkvlt](http://twitter.com/grkvlt/)**, **[@turlinux](http://twitter.com/turlinux/)** and **[@duncanjw](http://twitter.com/duncanjw/)**.
 
 - **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk by Andrew Kennedy at London CloudStack Meetup, June 2014.
 - **[Clocker: Docker in the Cloud](https://speakerdeck.com/grkvlt/clocker-docker-in-the-cloud)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, July 2014.
@@ -11,6 +11,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Clocker](http://www.slideshare.net/DuncanJohnstonWatt/openstack-summit-paris-clocker-lightning-talk-nov-3)** Lightning talk by Duncan Johnston-Watt at OpenStack Summit Paris, November 2014.
 - **[Deploying Complex Applications on Docker using Apache Brooklyn](https://speakerdeck.com/grkvlt/deploying-complex-applications-on-docker-using-apache-brooklyn-1)** Talk by Andrew Kennedy at ApacheCon Budapest, November 2014.
 - **[Docker Networking with Clocker and Weave](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-weave)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, November 2014.
+- **[Apache jclouds and Docker](https://speakerdeck.com/turlinux/apache-jclouds-and-docker)** Lightning talk by Andrea Turli at Cloudsoft, Amdterdam, Decmber 2014.
 - **[Clocker: The Docker Cloud Maker](https://speakerdeck.com/grkvlt/clocker-the-docker-cloud-maker)** Talk by Andrew Kennedy at DockerCon Europe, Amsterdam, December 2014.
 - **[Clocker: How to Train your Docker Cloud](https://speakerdeck.com/grkvlt/clocker-how-to-train-your-docker-cloud)** Talk by Andrew Kennedy at QCon, London, March 2015.
 
