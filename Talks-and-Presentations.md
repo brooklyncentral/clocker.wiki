@@ -23,6 +23,7 @@ These are videos for some of the talks listed above.
 - **[Clocker: Creating a Docker Cloud w/ Apache Brooklyn](http://youtu.be/RNuNHmsydxY)** by Andrew Kennedy.
 - **[Running Riak in a Docker Cloud using Apache Brooklyn](http://youtu.be/Smb6wztnpec)** by Alex Heneveld and Duncan Johnston-Watt.
 - **[Clocker: The Docker Cloud Maker](http://youtu.be/ClyAr8RryYs)** by Andrew Kennedy.
+
 # Podcasts
 
 - The Cloudcast #166 **[Creating a Docker Cloud with Clocker](http://www.thecloudcast.net/2014/10/0-false-18-pt-18-pt-0-0-false-false.html)** with Brian Gracely and Andrew Kennedy.
