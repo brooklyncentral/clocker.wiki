@@ -14,7 +14,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Apache jclouds and Docker](https://speakerdeck.com/turlinux/apache-jclouds-and-docker)** Lightning talk by Andrea Turli at Cloudsoft, Amdterdam, Decmber 2014.
 - **[Clocker: The Docker Cloud Maker](https://speakerdeck.com/grkvlt/clocker-the-docker-cloud-maker)** Talk by Andrew Kennedy at DockerCon Europe, Amsterdam, December 2014.
 - **[Clocker: How to Train your Docker Cloud](https://speakerdeck.com/grkvlt/clocker-how-to-train-your-docker-cloud)** Talk by Andrew Kennedy at QCon, London, March 2015.
-- **[Clocker: the Docker Cloud Maker](http://rome2015.codemotionworld.com/conference/22/?dlink=dtalk990)** Talk by Andrea Turli at Codemorion, Rome, March 2015
+- **[Clocker: the Docker Cloud Maker](https://speakerdeck.com/turlinux/clocker-dot-io-the-docker-cloud-maker)** Talk by Andrea Turli at Codemorion, Rome, March 2015
 
 ### Upcoming
 
