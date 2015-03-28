@@ -2,6 +2,7 @@
 * [[Talks and Presentations]]
 * [[Networking tools]]
 ** [[Weave]]
+** [[Calico]]
 ** [[libswarm]]
 ** [[Kubernetes|Google Kubernetes]]
 * Documentation
