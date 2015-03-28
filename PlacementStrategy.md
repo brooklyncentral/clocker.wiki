@@ -89,4 +89,4 @@ User defined placement strategies can be configured if the classes are available
     List<DockerHostLocation> filterLocations(List<DockerHostLocation> locations, Entity context);
 ```
 
-Alternatively, the [BasicDockerPlacementStrategy](https://github.com/brooklyncentral/clocker/blob/master/docker/src/main/java/brooklyn/location/docker/strategy/BasicDockerPlacementStrategy.java) is available. Classes extending this should implement both a `Predicate` that accepts or rejects `DockerHostLocation` instances and a `Comparator` that acn order the locations. The default behaviour is to accept _all_ hosts with no ordering.
+Alternatively, the [BasicDockerPlacementStrategy](https://github.com/brooklyncentral/clocker/blob/master/docker/src/main/java/brooklyn/location/docker/strategy/BasicDockerPlacementStrategy.java) is available. Classes extending this should implement both a `Predicate` that accepts or rejects `DockerHostLocation` instances and a `Comparator` that can order the locations. The default behaviour is to accept _all_ hosts, with no ordering.
