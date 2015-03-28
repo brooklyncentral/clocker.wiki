@@ -14,5 +14,5 @@ Find out more about the Clocker components and building blueprints for use with 
 - [[DockerHost]]
 - [[DockerContainer]]
 - [[PlacementStrategy]]
-- [[WeaveInfrastructure]]
-- [[WeaveContainer]]
+- [[SdnProvider]]
+- [[SdnAgent]]
