@@ -17,7 +17,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Clocker.io, the Docker Cloud Maker](https://speakerdeck.com/turlinux/clocker-dot-io-the-docker-cloud-maker)** Talk by Andrea Turli at Codemotion, Rome, March 2015.
 - **[Simulating Production with Clocker](https://speakerdeck.com/grkvlt/simulating-production-with-clocker)** Talk by Andrew Kennedy at ApacheCon NA Container Track, Austin, April 2015.
 - **[How to create a Docker cloud using Brooklyn, jclouds and Clocker](https://speakerdeck.com/turlinux/how-to-create-a-docker-cloud-using-brooklyn-jclouds-and-clocker)** Talk by Andrea Turli at ApacheCon NA Container Track, Austin, April 2015.
-- **[Docker Networking with Clocker and Calico](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-calico)** Lightning Talk by Andrew Kennedy at Container Camp, San Francisco, April 2015.
+- **[Docker Networking with Clocker and Calico](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-calico)** Lightning Talk by Andrew Kennedy at Cloud camp and Container Camp, San Francisco, April 2015.
 
 ### Upcoming
 
