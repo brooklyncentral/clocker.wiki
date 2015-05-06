@@ -33,6 +33,7 @@ These are videos for some of the talks listed above.
 - **[Clocker: Creating a Docker Cloud w/ Apache Brooklyn](http://youtu.be/RNuNHmsydxY)** by Andrew Kennedy.
 - **[Running Riak in a Docker Cloud using Apache Brooklyn](http://youtu.be/Smb6wztnpec)** by Alex Heneveld and Duncan Johnston-Watt.
 - **[Clocker: The Docker Cloud Maker](http://youtu.be/ClyAr8RryYs)** by Andrew Kennedy.
+- **[Clocker.io, the Docker Cloud Maker](https://youtu.be/zz3BspbCwUk)** by Andrea Turli.
 - **[Simulating Production with Clocker](http://youtu.be/IxcgOZUx5nE)** by Andrew Kennedy.
 - **[How to create a Docker cloud using Brooklyn, jclouds and Clocker](http://youtu.be/oBEwFpYD620)** by Andrea Turli.
 
