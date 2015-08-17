@@ -19,6 +19,8 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[How to create a Docker cloud using Brooklyn, jclouds and Clocker](https://speakerdeck.com/turlinux/how-to-create-a-docker-cloud-using-brooklyn-jclouds-and-clocker)** Talk by Andrea Turli at ApacheCon NA Container Track, Austin, April 2015.
 - **[Docker Networking with Clocker and Calico](https://speakerdeck.com/grkvlt/docker-networking-with-clocker-and-calico)** Lightning Talk by Andrew Kennedy at Cloud Camp and Container Camp, San Francisco, April 2015 and Cloud Camp, London, May 2015.
 - **[Clocker 1.0.0 Preview](https://speakerdeck.com/grkvlt/clocker-1-dot-0-0-preview)** Lightning Talk by Andrew Kennedy at Cloud Camp, San Francisco, June 2015.
+- **[Bringing Docker to the Cloud](https://speakerdeck.com/grkvlt/bringing-docker-to-the-cloud)** Sky Tech Talk by Andrew Kennedy, London, June 2015
+- **[Clocker Now and Next](https://speakerdeck.com/grkvlt/clocker-now-and-next)** Lightning Talk by Andrew Kennedy at Container Days, Seattle, August 2015.
 
 ### Upcoming
 
