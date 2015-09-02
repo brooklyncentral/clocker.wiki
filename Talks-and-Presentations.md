@@ -21,6 +21,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Clocker 1.0.0 Preview](https://speakerdeck.com/grkvlt/clocker-1-dot-0-0-preview)** Lightning Talk by Andrew Kennedy at Cloud Camp, San Francisco, June 2015.
 - **[Bringing Docker to the Cloud](https://speakerdeck.com/grkvlt/bringing-docker-to-the-cloud)** Sky Tech Talk by Andrew Kennedy, London, June 2015
 - **[Clocker Now and Next](https://speakerdeck.com/grkvlt/clocker-now-and-next)** Lightning Talk by Andrew Kennedy at Container Days, Seattle, August 2015.
+- **[Clocker, Calico and Docker](https://speakerdeck.com/grkvlt/clocker-calico-and-docker)** Talk at Container Con, Seattle, August 2015.
 
 ### Upcoming
 
