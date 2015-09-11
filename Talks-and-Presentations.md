@@ -22,6 +22,7 @@ These are listed in chronological order. Look out for announcements on Twitter f
 - **[Bringing Docker to the Cloud](https://speakerdeck.com/grkvlt/bringing-docker-to-the-cloud)** Sky Tech Talk by Andrew Kennedy, London, June 2015
 - **[Clocker Now and Next](https://speakerdeck.com/grkvlt/clocker-now-and-next)** Lightning Talk by Andrew Kennedy at Container Days, Seattle, August 2015.
 - **[Clocker, Calico and Docker](https://speakerdeck.com/grkvlt/clocker-calico-and-docker)** Talk at Container Con, Seattle, August 2015.
+- **[Using Clocker with Project Calico](https://speakerdeck.com/grkvlt/)** - _Running Production Workloads in the Cloud_ - Talk at Software Circus, Amsterdam, September 2015.
 
 ### Upcoming
 
