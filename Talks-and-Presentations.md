@@ -1,6 +1,6 @@
 # Upcoming Events
 
-- **Wide-Area Docker with Clocker and Swarm** by Andrew Kennedy at [CloudOpen Europe 2015](http://events.linuxfoundation.org/events/cloudopen-europe) in Dublin, Ireland. [Monday, October 5 2015 from 10h30 to 11h20](http://sched.co/3y2e).
+- **Wide-Area Docker with Clocker and Swarm** by Andrew Kennedy at [CloudOpen Europe 2015](http://events.linuxfoundation.org/events/cloudopen-europe) in Dublin, Ireland. _[Monday, October 5 2015 at 10h30](http://sched.co/3y2e)_.
 - The [Edinburgh Docker Meetup](http://www.meetup.com/Docker-Edinburgh/) takes place every two months, and Andrew will always be present there.
 
 We have proposed talks for DockerCon, CloudOpen and other conferences throughout the year... Plus, there are various other Docker and DevOps meetings, conferences and get togethers that we will be speaking at or attending.
