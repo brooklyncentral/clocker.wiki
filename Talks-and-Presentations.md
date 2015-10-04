@@ -64,7 +64,7 @@ This is a YouTube Playlist, curated by [Clay Tyler](https://www.youtube.com/chan
 
 Finally, here is a clip of _Nyan Whale_ to liven things up...
 
-[![Nyan Whale](http://brooklyncentral.github.io/clocker/images/nyan-whale.png)](https://youtu.be/2c_rmqme6rc)
+[![Nyan Whale](http://brooklyncentral.github.io/clocker/images/nyan-thumb-whale.png)](https://youtu.be/2c_rmqme6rc)
 
 # Podcasts
 
