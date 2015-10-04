@@ -53,7 +53,7 @@ These are videos for some of the talks listed above.
 
 This is a YouTube Playlist, curated by [Clay Tyler](https://www.youtube.com/channel/UC-jcHyqBJZPIHKtKUP3zp0Q/feed).
 
-- **[Clocker and Apache Brooklyn](https://www.youtube.com/playlist?list=PL0PETIksMX9ig0CODx_WPRCfBszW_91G1)
+- **[Clocker and Apache Brooklyn](https://www.youtube.com/playlist?list=PL0PETIksMX9ig0CODx_WPRCfBszW_91G1)**
 
 # Podcasts
 
