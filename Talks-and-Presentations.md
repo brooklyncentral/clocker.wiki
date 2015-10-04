@@ -62,10 +62,6 @@ This is a YouTube Playlist, curated by [Clay Tyler](https://www.youtube.com/chan
 
 - **[Clocker and Apache Brooklyn](https://www.youtube.com/playlist?list=PL0PETIksMX9ig0CODx_WPRCfBszW_91G1)**
 
-Finally, here is a clip of _Nyan Whale_ to liven things up...
-
-[![Nyan Whale](http://brooklyncentral.github.io/clocker/images/nyan-thumb-whale.png)](https://youtu.be/2c_rmqme6rc)
-
 # Podcasts
 
 - The Cloudcast #166 **[Creating a Docker Cloud with Clocker](http://www.thecloudcast.net/2014/10/0-false-18-pt-18-pt-0-0-false-false.html)** with Brian Gracely and Andrew Kennedy.
@@ -74,3 +70,7 @@ Finally, here is a clip of _Nyan Whale_ to liven things up...
 
 <!-- **[]() by Mike Zaccardo at Cloudsoft. -->
 - **[Deploying Complex Apps with Clocker, the Docker Cloud Maker](http://thenewstack.io/deploying-complex-apps-with-clocker-the-docker-cloud-maker/)** with Alex Williams and Andrew Kennedy.
+
+----
+> Finally, here is a clip of _Nyan Whale_ to liven things up...
+> [![Nyan Whale](http://brooklyncentral.github.io/clocker/images/nyan-thumb-whale.png)](https://youtu.be/2c_rmqme6rc)
