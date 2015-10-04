@@ -38,6 +38,13 @@ These are listed below in reverse chronological order, most recent first. Look o
 - **[Clocker: Docker in the Cloud](https://speakerdeck.com/grkvlt/clocker-docker-in-the-cloud)** Talk by Andrew Kennedy at Edinburgh Docker Meetup, July 2014.
 - **[Introducing Clocker: Using Apache Brooklyn and Docker in the Cloud](https://speakerdeck.com/grkvlt/introducing-clocker-using-apache-brooklyn-and-docker-in-the-cloud)** Talk by Andrew Kennedy at London CloudStack Meetup, June 2014.
 
+### Edinburgh Docker Meetup
+
+These are some invited talks given at the Meetup which contain useful background information on projects associated with Clocker and Apache Brooklyn.
+
+- **[Introducing the Open Container Project](http://www.slideshare.net/grkvlt/cff-2015-meetup-cloud-soft)** Talk by Sam Ramji, Cloud Foundry Foundation, at the Edinburgh Docker Meetup, July 2015.
+- **[calico and Containers: Simple IP Networking](http://www.slideshare.net/grkvlt/metaswitch-project-calico)** Talk by Peter White, Metaswitch, at the Edinburgh Docker Meetup, March 2015.
+
 # Videos
 
 These are videos for some of the talks listed above.
