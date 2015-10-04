@@ -11,9 +11,9 @@ These are listed below in reverse chronological order, most recent first. Look o
 
 ### 2015
 
-- **[Running Docker in Production - Using Apache Brooklyn, Clocker and Project Calico](https://speakerdeck.com/grkvlt/running-docker-in-production)** Talk by Andrew Kennedy at ApacheCon CORE Europe, Budapest, October 2015.
+- **[Running Docker in Production: Using Apache Brooklyn, Clocker and Project Calico](https://speakerdeck.com/grkvlt/running-docker-in-production)** Talk by Andrew Kennedy at ApacheCon CORE Europe, Budapest, October 2015.
 - **[Apache Brooklyn Hacks](https://speakerdeck.com/rdowner/apache-brooklyn-hacks)** Talk by Richard Downer at ApacheCon CORE Europe, Budapest, October 2015.
-- **[Using Clocker with Project Calico - Running Production Workloads in the Cloud](https://speakerdeck.com/grkvlt/using-clocker-with-project-calico-running-production-workloads-in-the-cloud)** Talk by Andrew Kennedy at Software Circus, Amsterdam, September 2015.
+- **[Using Clocker with Project Calico: Running Production Workloads in the Cloud](https://speakerdeck.com/grkvlt/using-clocker-with-project-calico-running-production-workloads-in-the-cloud)** Talk by Andrew Kennedy at Software Circus, Amsterdam, September 2015.
 - **[Clocker, Calico and Docker](https://speakerdeck.com/grkvlt/clocker-calico-and-docker)** Talk by Andrew Kennedy at Container Con, Seattle, August 2015.
 - **[Clocker Now and Next](https://speakerdeck.com/grkvlt/clocker-now-and-next)** Lightning Talk by Andrew Kennedy at Container Days, Seattle, August 2015.
 - **[Bringing Docker to the Cloud](https://speakerdeck.com/grkvlt/bringing-docker-to-the-cloud)** Sky Tech Talk by Andrew Kennedy, London, June 2015
@@ -48,7 +48,7 @@ These are videos for some of the talks listed above.
 - **[Clocker.io, the Docker Cloud Maker](https://youtu.be/zz3BspbCwUk)** by Andrea Turli.
 - **[Clocker: The Docker Cloud Maker](http://youtu.be/ClyAr8RryYs)** by Andrew Kennedy.
 - **[Running Riak in a Docker Cloud using Apache Brooklyn](http://youtu.be/Smb6wztnpec)** by Alex Heneveld and Duncan Johnston-Watt.
-- **[Clocker: Creating a Docker Cloud w/ Apache Brooklyn](http://youtu.be/RNuNHmsydxY)** by Andrew Kennedy.
+- **[Clocker: Creating a Docker Cloud with Apache Brooklyn](http://youtu.be/RNuNHmsydxY)** by Andrew Kennedy.
 - **[Clocker: Docker in the Cloud](http://youtu.be/kZJnpORS6zE)** by Andrew Kennedy.
 
 This is a YouTube Playlist, curated by [Clay Tyler](https://www.youtube.com/channel/UC-jcHyqBJZPIHKtKUP3zp0Q/feed).
