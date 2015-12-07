@@ -38,11 +38,19 @@ Rejects any hosts with current CPU usage greater than `maxCpu`, and leaves order
 
 Configured with `minRam` and `minCores` values, which are used to reject any hosts that do not have the required available RAM and CPU cores. This strategy checks the currently running containers to determine the RAM and CPU cores being used by them, and subtracts this from the configuration of the host virtual machine to determine the available capacity for the new container.
 
+### LabelPlacementStrategy
+
+Checks host tags against configured set of labels.
+
+### HostnamePlacementStrategy
+
+Checks the hostname matches a given regular expression.
+
 # Placement Strategy Definition
 
 Strategies are configred in the YAML blueprint for the Docker Cloud application as Brooklyn objects in a list; the default setting for Clocker is as follows:
 
-```JS
+```YAML
     docker.container.strategies:
     - $brooklyn:object:
         type: "brooklyn.location.docker.strategy.MaxContainersPlacementStrategy"
@@ -58,7 +66,7 @@ Strategies are configred in the YAML blueprint for the Docker Cloud application 
 
 This configuration is for 8 containers per host maximum, with breadth first placement, and will reject any host with CPU usage over 75%. An example of configuring entity strategies is shown here:
 
-```
+```YAML
 - serviceType: brooklyn.entity.nosql.redis.RedisStore
   brooklyn.config:
     docker.container.strategies:
@@ -75,7 +83,20 @@ This configuration is for 8 containers per host maximum, with breadth first plac
           minRam: 1000
 ```
 
-This will place the `RedisStore` entity in a host with at least 2 GiB of available free memory, and the `NodeJsWebAppService` in a host with 1 GiB free.
+The above configuration will place the `RedisStore` entity in a host with at least 2 GiB of available free memory, and the `NodeJsWebAppService` in a host with 1 GiB free.
+
+The next strategy shown will choose a host that has the `ssd` label set. This would normally be configured when the hosts are created, for example by setting metadata or by using the cloud provider's console to add a tag for particular VMs. In this case we assume that hosts provisioned with SSD storage have the `ssd` tag set, and we want our NoSQL store to take advantage of this.
+
+```YAML
+- serviceType: brooklyn.entity.nosql.redis.RedisStore
+  brooklyn.config:
+    docker.container.strategies:
+    - $brooklyn:object:
+        type: "brooklyn.location.docker.strategy.LabelPlacementStrategy"
+        brooklyn.config:
+          labels:
+          - "ssd"
+```
 
 # Placement Strategy Implementation
 
