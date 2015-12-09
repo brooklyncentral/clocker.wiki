@@ -43,7 +43,7 @@ These are listed below in reverse chronological order, most recent first. Look o
 These are some invited talks given at the Meetup which contain useful background information on projects associated with Clocker and Apache Brooklyn.
 
 - **[Introducing the Open Container Project](http://www.slideshare.net/grkvlt/cff-2015-meetup-cloud-soft)** Talk by Sam Ramji, Cloud Foundry Foundation, at the Edinburgh Docker Meetup, July 2015.
-- **[calico and Containers: Simple IP Networking](http://www.slideshare.net/grkvlt/metaswitch-project-calico)** Talk by Peter White, Metaswitch, at the Edinburgh Docker Meetup, March 2015.
+- **[Calico and Containers: Simple IP Networking](http://www.slideshare.net/grkvlt/metaswitch-project-calico)** Talk by Peter White, Metaswitch, at the Edinburgh Docker Meetup, March 2015.
 
 # Videos
 
