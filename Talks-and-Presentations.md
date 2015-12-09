@@ -1,6 +1,5 @@
 # Upcoming Events
 
-- **Wide-Area Docker with Clocker and Swarm** by Andrew Kennedy at [CloudOpen Europe 2015](http://events.linuxfoundation.org/events/cloudopen-europe) in Dublin, Ireland. _[Monday, October 5 2015 at 10h30](http://sched.co/3y2e)_.
 - The [Edinburgh Docker Meetup](http://www.meetup.com/Docker-Edinburgh/) takes place every two months, and Andrew will always be present there.
 
 We have proposed talks for DockerCon, CloudOpen and other conferences throughout the year... Plus, there are various other Docker and DevOps meetings, conferences and get togethers that we will be speaking at or attending.
@@ -11,7 +10,8 @@ These are listed below in reverse chronological order, most recent first. Look o
 
 ### 2015
 
-- **[Running Docker in Production: Using Apache Brooklyn, Clocker and Project Calico](https://speakerdeck.com/grkvlt/running-docker-in-production)** Talk by Andrew Kennedy at ApacheCon CORE Europe, Budapest, October 2015.
+- **[Multi-Container Applications Spanning Docker, Mesos and OpenStack](https://speakerdeck.com/grkvlt/multi-container-applications-spanning-docker-mesos-and-openstack)** Lightning Talk by Andrew Kennedy at DockerCon Europe, Barcelona, November 2015.
+- **[Running Docker in Production: Using Apache Brooklyn, Clocker and Project Calico](https://speakerdeck.com/grkvlt/running-docker-in-production)** Talk by Andrew Kennedy at ApacheCon CORE Europe, Budapest, October 2015 and CloudOpen Europe, Dublin, October 2015.
 - **[Apache Brooklyn Hacks](https://speakerdeck.com/rdowner/apache-brooklyn-hacks)** Talk by Richard Downer at ApacheCon CORE Europe, Budapest, October 2015.
 - **[Using Clocker with Project Calico: Running Production Workloads in the Cloud](https://speakerdeck.com/grkvlt/using-clocker-with-project-calico-running-production-workloads-in-the-cloud)** Talk by Andrew Kennedy at Software Circus, Amsterdam, September 2015.
 - **[Clocker, Calico and Docker](https://speakerdeck.com/grkvlt/clocker-calico-and-docker)** Talk by Andrew Kennedy at Container Con, Seattle, August 2015.
