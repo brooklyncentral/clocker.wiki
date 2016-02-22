@@ -123,8 +123,35 @@ On the `master` branch, deploy the updated `-SNAPSHOT` artifacts to the Sonatype
 
 We also build a Docker image with the Clocker distribution, but the Docker Hub configuration must be updated manually. There is an automated build for [`clockercentral/clocker`](https://hub.docker.com/r/clockercentral/clocker/) and you must be logged into the Hub website with an account that has access to the `clockercentral` organization. If you do, then you can click on the _Build Settings_ tab, to see the current automated build configuration.
 
-Now, you can edit the current settings. First, replace the existing `-SNAPSHOT` release with the updated version if appropriate, for the row that configures the `master` branch. Then, look for the line configuring a tag with the previous version. This can be updated with the tag you created above, for example, `v1.2.0`, and the version should be set to the current version on the release branch, so simply `1.2.0`. There may be other lines, but they can be ignored.
+Now, you can edit the current settings. First, replace the existing `-SNAPSHOT` release with the updated version if appropriate, for the row that configures the `master` branch. Then, look for the line configuring a tag with the previous version. This can be updated with the tag you created above, for example, `v1.2.0`, and the version should be set to the current version on the release branch, so simply `1.2.0`. Finally, change the line configuring the release branch to use the new branch name if required, in this case `release/1.2.x`, for the `latest` image tag. There may be other lines, but they can be ignored.
 
 [[images/docker-hub-versions.png]]
 
-Finally, save the changes using the _Save Changes_ button.
+The settings should look similar to those in the screenshot above, depending on your version numbers. Save these changes using the _Save Changes_ button. This allows Docker Hub to build the Docker images when code is pushed to the GitHub repository.
+
+### Push The Changes
+
+The version number changes can now be pushed to GitHub. For the release branch, you will need to push the tag as well:
+```Bash
+% git push --force origin release/1.2.x --tags
+...
+```
+
+For the `master` branch, simply push as normal:
+```Bash
+% git push origin master
+```
+
+### Upload The Artifacts
+
+Make sure you are in the release branch, and check that the distribution archive has been created. This should be in `dist/target` and there will be two files you need, `brooklyn-clocker-dist.tar.gz` and the GPG signature named `brooklyn-clocker-dist.tar.gz.asc`. If you open the [releases](https://github.com/brooklyncentral/clocker/releases) page of the Clocker GitHub repository, you should see your new tag at the top. Click on this, followed by the _Edit Tag_ button.
+
+[[images/github-releases.png]]
+
+You can now update the name of the release to _Version X.Y.Z_ as appropriate, and enter any notes or other information about the release below. In the box below the release information, click on the _selecting them_ text, and you will be presented with a file upload dialog. Find the two release artifacts and select them, and they will be uploaded. Once this is complete, you should click the _Publich Release_ button to save the new release. If the version is a preview or temporary one, it is a good idea to check the _This is a pre-release_ box as well.
+
+## Results
+
+- You should see the new versioned release when you view the releases page for Clocker, and will be able to download both the distribution archive and its GPG signature.
+- On Docker Hub, or just when running Docker, you should be able to access `clockercentral/clocker:X.Y.Z` as a new Docker image.
+- On the Cloudsoft, and possibly Sonatype, Maven repositories the Jar files for the new release of Clocker will be accessible, and can be found by searching Artifactory or Sonatype Nexus.
