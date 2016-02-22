@@ -125,6 +125,6 @@ We also build a Docker image with the Clocker distribution, but the Docker Hub c
 
 Now, you can edit the current settings. First, replace the existing `-SNAPSHOT` release with the updated version if appropriate, for the row that configures the `master` branch. Then, look for the line configuring a tag with the previous version. This can be updated with the tag you created above, for example, `v1.2.0`, and the version should be set to the current version on the release branch, so simply `1.2.0`. There may be other lines, but they can be ignored.
 
-IMAGE
+[[images/docker-hub-versions.png]]
 
 Finally, save the changes using the _Save Changes_ button.
