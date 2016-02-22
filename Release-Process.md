@@ -5,10 +5,22 @@ This describes the process to follow for generating a Clocker release. Once we h
 
 The final release will consist of:
 
-1. Code in `release/<version>` branch updated with correct Clocker and other versions, and tagged as `v<version>`.
+1. Code in `release/X.Y.x` branch updated with correct Clocker and other versions, and tagged as `vX.Y.Z`.
 2. Clocker `brooklyn-clocker-dist.tar.gz` archive and `brooklyn-clocker-dist.tar.gz.asc` signature on the `releases/` page.
 3. Clocker Jar files pushed to Sonatype and to Cloudsoft Artifactory.
-4. Docker Hub `clockercentral/clocker` image created with tag `<vaersion>`.
+4. Docker Hub `clockercentral/clocker` image created with tag `X.Y.Z`.
+5. Clocker `master` branch `X.Y.0-SNAPSHOT` version incremented.
+6. Clocker `README.md` files updated to point at latest artifact short URLs.
+
+## Current Version
+
+The current Clocker version is `1.1.0-SNAPSHOT` on `master` and `1.1.0-PREVIEW.20160215` on the `release/1.1.x` branch.
+
+You can download the distribution archive at the [releases](https://github.com/brooklyncentral/clocker/releases/tag/v1.1.0-PREVIEW.20160215) page, or use Docker to run the latest image:
+```Bash
+% docker run -v ~/.brooklyn:/root/.brooklyn -v ~/.ssh:/root/.ssh -P \
+    -d clockercentral/clocker:1.1.0-PREVIEW.20160215
+```
 
 ## Release Process
 
@@ -94,6 +106,9 @@ On the `master` branch, you should update the `-SNAPSHOT` version if required:
 % git commit -m "Version 1.3.0-SNAPSHOT"
 ...
 ```
+### Update the `README.md` File
+
+Using <git.io>, create a new short URL for the Clocker distribution archive download link in the `README.md` file.
 
 ### Build The Release
 
