@@ -34,10 +34,6 @@ Rejects any hosts with more than `maxContainers` already deployed, and leaves or
 
 Rejects any hosts with current CPU usage greater than `maxCpu`, and leaves ordering unchanged.
 
-### ProvisioningFlagsPlacementStrategy
-
-Configured with `minRam` and `minCores` values, which are used to reject any hosts that do not have the required available RAM and CPU cores. This strategy checks the currently running containers to determine the RAM and CPU cores being used by them, and subtracts this from the configuration of the host virtual machine to determine the available capacity for the new container.
-
 ### LabelPlacementStrategy
 
 Checks host tags against configured set of labels.
@@ -64,26 +60,7 @@ Strategies are configred in the YAML blueprint for the Docker Cloud application 
           maxCpuUsage: 0.75
 ```
 
-This configuration is for 8 containers per host maximum, with breadth first placement, and will reject any host with CPU usage over 75%. An example of configuring entity strategies is shown here:
-
-```YAML
-- serviceType: brooklyn.entity.nosql.redis.RedisStore
-  brooklyn.config:
-    docker.container.strategies:
-    - $brooklyn:object:
-        type: "brooklyn.location.docker.strategy.ProvisioningFlagsPlacementStrategy"
-        brooklyn.config:
-          minRam: 2000
-- serviceType: brooklyn.entity.webapp.nodejs.NodeJsWebAppService
-  brooklyn.config:
-    docker.container.strategies:
-    - $brooklyn:object:
-        type: "brooklyn.location.docker.strategy.ProvisioningFlagsPlacementStrategy"
-        brooklyn.config:
-          minRam: 1000
-```
-
-The above configuration will place the `RedisStore` entity in a host with at least 2 GiB of available free memory, and the `NodeJsWebAppService` in a host with 1 GiB free.
+This configuration is for 8 containers per host maximum, with breadth first placement, and will reject any host with CPU usage over 75%.
 
 The next strategy shown will choose a host that has the `ssd` label set. This would normally be configured when the hosts are created, for example by setting metadata or by using the cloud provider's console to add a tag for particular VMs. In this case we assume that hosts provisioned with SSD storage have the `ssd` tag set, and we want our NoSQL store to take advantage of this.
 
